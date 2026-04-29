@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qatys — Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <span class="site-title">Qatys</span>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="progress.html">Progress</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-card reveal">
+      <h2>Account Access</h2>
+      <p class="tagline">Create an account or sign in to access your progress dashboard.</p>
+
+      <div class="auth-tabs" role="tablist" aria-label="Authentication tabs">
+        <button class="tab-btn active" data-tab="login" type="button">Login</button>
+        <button class="tab-btn" data-tab="register" type="button">Register</button>
+      </div>
+
+      <form id="loginForm" class="auth-form auth-pane" novalidate>
+        <label>
+          Email
+          <input id="loginEmail" type="email" placeholder="student@example.com" required>
+        </label>
+        <label>
+          Password
+          <input id="loginPassword" type="password" placeholder="Enter password" minlength="6" required>
+        </label>
+        <button class="primary-btn" type="submit">Sign in</button>
+      </form>
+
+      <form id="registerForm" class="auth-form auth-pane hidden" novalidate>
+        <label>
+          Full Name
+          <input id="registerName" type="text" placeholder="Aruzhan A." required>
+        </label>
+        <label>
+          Email
+          <input id="registerEmail" type="email" placeholder="student@example.com" required>
+        </label>
+        <label>
+          Password
+          <input id="registerPassword" type="password" placeholder="At least 6 characters" minlength="6" required>
+        </label>
+        <button class="primary-btn" type="submit">Create account</button>
+      </form>
+
+      <p id="authMessage" class="helper-text" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Qatys login portal.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

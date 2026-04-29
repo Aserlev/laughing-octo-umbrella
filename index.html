@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qatys — Olympiad Finder Kazakhstan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <span class="site-title">Qatys</span>
+      <nav class="nav" aria-label="Sections">
+        <a href="#finder">Finder</a>
+        <a href="#tasks">Project Tasks</a>
+        <a href="#why">Why Qatys</a>
+        <a href="login.html" id="authNavAction">Login</a>
+        <a href="progress.html">Progress</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <p class="eyebrow">For students in Kazakhstan</p>
+      <h1>Find Olympiads in one place</h1>
+      <p class="tagline">A minimal platform concept to discover Olympiads, track deadlines, and filter by subject and grade level.</p>
+      <div class="hero-actions">
+        <a class="primary-btn" href="#finder">Browse opportunities</a>
+        <a class="ghost-btn" href="login.html">Get started</a>
+      </div>
+    </section>
+
+    <section id="finder" class="panel reveal" aria-labelledby="finder-heading">
+      <h2 id="finder-heading">Olympiad Finder</h2>
+      <div class="filter-bar">
+        <label>
+          Subject
+          <select id="subjectFilter">
+            <option value="all">All subjects</option>
+            <option value="mathematics">Mathematics</option>
+            <option value="physics">Physics</option>
+            <option value="informatics">Informatics</option>
+            <option value="chemistry">Chemistry</option>
+            <option value="biology">Biology</option>
+          </select>
+        </label>
+        <label>
+          Grade
+          <select id="gradeFilter">
+            <option value="all">9-11</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+          </select>
+        </label>
+        <label>
+          Format
+          <select id="formatFilter">
+            <option value="all">All</option>
+            <option value="online">Online</option>
+            <option value="offline">Offline</option>
+            <option value="hybrid">Hybrid</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cards" id="olympiadCards">
+        <article class="card reveal" data-subject="mathematics" data-format="offline" data-grade="9,10,11">
+          <p class="card-meta">Mathematics • National</p>
+          <h3>Republic Olympiad Selection</h3>
+          <p>For grades 9-11. Multi-stage competition with regional qualifiers and final round.</p>
+          <p class="deadline">Deadline: 20 Nov 2026</p>
+        </article>
+        <article class="card reveal" data-subject="informatics" data-format="online" data-grade="10,11">
+          <p class="card-meta">Informatics • Regional</p>
+          <h3>Almaty Coding Olympiad</h3>
+          <p>Algorithmic programming contest focused on problem solving and speed.</p>
+          <p class="deadline">Deadline: 04 Dec 2026</p>
+        </article>
+        <article class="card reveal" data-subject="physics" data-format="hybrid" data-grade="9,10,11">
+          <p class="card-meta">Physics • National</p>
+          <h3>Young Physicists Challenge KZ</h3>
+          <p>Team-based competition with practical tasks and scientific presentation rounds.</p>
+          <p class="deadline">Deadline: 12 Dec 2026</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tasks" class="panel reveal" aria-labelledby="tasks-heading">
+      <h2 id="tasks-heading">Project Tasks (From Research File)</h2>
+      <div class="task-list">
+        <article class="task">
+          <h3>1. Market Analysis</h3>
+          <p>Review existing educational platforms in Kazakhstan and identify service and UX gaps for students searching Olympiads.</p>
+        </article>
+        <article class="task">
+          <h3>2. Problem Validation</h3>
+          <p>Use surveys and interviews with 9th-11th grade students to validate missed deadlines and information fragmentation.</p>
+        </article>
+        <article class="task">
+          <h3>3. UI/UX Design</h3>
+          <p>Create a clear, mobile-friendly interface where students can discover relevant opportunities within two to three clicks.</p>
+        </article>
+        <article class="task">
+          <h3>4. MVP Development</h3>
+          <p>Build a functional minimum viable product with core features: categorization, filtering, and deadline visibility.</p>
+        </article>
+        <article class="task">
+          <h3>5. User Testing</h3>
+          <p>Test the product with a focus group, collect feedback, fix issues, and improve design clarity and speed.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="why" class="panel reveal" aria-labelledby="why-heading">
+      <h2 id="why-heading">Why Qatys</h2>
+      <blockquote class="stats">
+        72.7% of surveyed students described current olympiad information systems as very disorganized.
+        <cite>Research finding from the project document</cite>
+      </blockquote>
+      <ul class="plain">
+        <li>Centralized information instead of fragmented social channels</li>
+        <li>Personalized filtering by subject and interest</li>
+        <li>Clear deadline tracking to reduce missed opportunities</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Qatys concept website for olympiad discovery in Kazakhstan.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
